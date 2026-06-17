@@ -21,3 +21,22 @@ yarn-error.log
 /.nova
 /.vscode
 /.zed
+# Docker
+docker/mysql/data
+docker/php/php.ini
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+/storage/logs/*
+!/storage/logs/.gitkeep
+
+# Coverage
+/coverage
+.phpunit.coverage
+
+# OS
+.DS_Store
